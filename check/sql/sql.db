@@ -1,0 +1,4 @@
+-- Get only the companies in the Fintech sector
+SELECT company_name, corporate_website, ceo_name 
+FROM master_registry
+WHERE primary_domain = 'Fintech';
